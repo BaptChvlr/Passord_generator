@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Générateur de mot de passe</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src = "https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 flex items-center justify-center h-screen text-white">
+    <div class="bg-gray-800 p-8 rounded-2xl shadow-xl w-96">
+        
+        <h1 class="text-2xl font-bold text-center mb-6">
+            Générateur de mot de passe
+        </h1>
+
+        <input id="password" readonly class="w-full p-3 mb-4 text-black rounded-lg">
+
+        <div class="space-y-3 mb-4">
+
+            <div class="flex justify-between items-center">
+                <label>Longueur</label>
+                <input type="number" id="length" value="12" class="w-20 p-1 text-black rounded">
+            </div>
+
+            <label class="flex justify-between">
+                Majuscules
+                <input type="checkbox" id="uppercase" checked>
+            </label>
+
+            <label class="flex justify-between">
+                Minuscules
+                <input type="checkbox" id="lowercase" checked>
+            </label>
+
+            <label class="flex justify-between">
+                Chiffres
+                <input type="checkbox" id="numbers" checked>
+            </label>
+
+            <label class="flex justify-between">
+                Symboles
+                <input type="checkbox" id="symbols">
+            </label>
+
+        </div>
+
+        <button onclick="generatePassword()" class="w-full bg-green-500 hover:bg-green-600 transition p-3 rounded-lg font-semibold">
+            Générer
+        </button>
+        <button onclick="copyPassword()" class="w-full mt-2 bg-blue-500 hover:bg-blue-600 transition p-2 rounded-lg">
+            Copier
+        </button>
+        <div class="w-full bg-gray-700 h-2 rounded mt-3">
+            <div id="strength" class="h-2 bg-green-500 rounded w-1/2"></div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
